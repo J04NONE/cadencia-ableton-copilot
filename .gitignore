@@ -1,0 +1,55 @@
+# ─── Credenciales y config local ──────────────────────────────────────────────
+.claude/
+.mcp.json
+*.local.json
+.env
+.env.*
+
+# ─── Ableton Live project files (binarios pesados, proyectos personales) ─────
+Proyecto1 Project/
+Will reggaetoon/
+*.als
+*.adg
+*.adv
+*.alp
+
+# Ableton sample analysis cache
+*.asd
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+wheels/
+*.whl
+
+# ─── Audio samples (binarios grandes) ─────────────────────────────────────────
+*.wav
+*.aif
+*.aiff
+*.mp3
+*.ogg
+*.flac
+
+# ─── OS files ────────────────────────────────────────────────────────────────
+Desktop.ini
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.lnk
+
+# ─── IDE ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── Logs / temp / node ─────────────────────────────────────────────────────
+*.log
+*.tmp
+node_modules/
